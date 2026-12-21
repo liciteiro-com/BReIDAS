@@ -9,6 +9,7 @@
 - ANPD, guia de mecanismos de aferição de idade: https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@display-file/file
 - Rede Blockchain Brasil (RBB): https://github.com/RBBNet/rbb
 - Credenciais digitais, Ceweb.br: https://credenciaisdigitais.ceweb.br/
+- Relatório executivo-analítico do 2º Workshop de Credenciais Verificáveis (NIC.br e Ceweb.br, 2026): https://acervo.ceweb.br/acervos/conteudo/bba23f2c-6188-4812-81ef-a2100b668131
 
 ## União Europeia
 
