@@ -11,6 +11,7 @@ A proposta de padrão que nasce deste estudo será publicada depois, em separado
 - [Linha do tempo 2001–2026](linha-do-tempo.md)
 - [Vídeos com minutagem](videos.md)
 - [Normas e referências oficiais](referencias.md)
+- [Caminhos do órgão público](caminhos-orgao-publico.md): o que um órgão pede para emitir e conferir documentos verificáveis (gov.br, ICP-Brasil, Vio, Conecta, RBB)
 
 ## Como ler
 
