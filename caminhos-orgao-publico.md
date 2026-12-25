@@ -96,7 +96,7 @@ Base: **Portaria Senatran nº 139, de 20/02/2025**, que "disciplina o acesso aos
 
 - **Para que serve:** o sistema do órgão confere na fonte, por API, CNPJ, CND da Receita, CADIN e outros, sem pedir papel à empresa.
 - **Quem pede:** órgão público, pelo dirigente de TI e pelo responsável técnico, que assinam a solicitação. [confirmado: guia de adesão v2.0] Disponível para municípios depende da API: no catálogo, "CNPJ – Consulta de Empresas" e "CND – Consulta Certidão Negativa de Débitos" aparecem para federal e estadual; "CADIN" aparece também para municipal; "Consulta Dívida Ativa da União" (PGFN) e "WSDenatran" só federal. [confirmado: catálogo, cópia de 20/12/2026] SICAF, CEIS/CNEP, CRF/FGTS, CNDT e Juntas não estavam no catálogo.
-- **Base normativa:** Decreto 10.046/2019 (governança no compartilhamento de dados) e LGPD [inferido: não citados nas páginas lidas].
+- **Base normativa:** Decreto 13.201/2026 (governança no compartilhamento de dados; revogou o Decreto 10.046/2019 em 09/12/2026) e LGPD [inferido: não citados nas páginas lidas].
 - **Passo a passo** [confirmado: guia "Solicitação de novas adesões" v2.0 e página "Acessar os serviços do Conecta"]:
   1. Escolher a API no catálogo: https://www.gov.br/conecta/catalogo/
   2. Entrar no Gerenciador de API (https://gestor.conectagov.estaleiro.serpro.gov.br/) → Solicitações de Adesão → Nova solicitação.
