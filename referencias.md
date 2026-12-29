@@ -5,6 +5,8 @@
 - MP 2.200-2/2001, ICP-Brasil: https://www.planalto.gov.br/ccivil_03/mpv/antigas_2001/2200-2.htm
 - Lei 14.063/2020, assinaturas eletrônicas: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm
 - Decreto 12.880/2026: https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12880.htm
+- Decreto 13.201/2026, Política de Governança de Dados (revogou o Decreto 10.046/2019): https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13201.htm
+- Decreto 8.777/2016, Política de Dados Abertos (vigente; alterado pelo Decreto 13.201/2026, art. 52): https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm
 - Atas do Comitê Gestor da ICP-Brasil: https://www.gov.br/iti/pt-br/assuntos/comite-gestor/atas
 - ANPD, guia de mecanismos de aferição de idade: https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@display-file/file
 - Rede Blockchain Brasil (RBB): https://github.com/RBBNet/rbb
